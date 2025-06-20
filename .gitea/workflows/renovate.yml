@@ -9,7 +9,7 @@ on:
 
 jobs:
   renovate:
-    container: ghcr.io/renovatebot/renovate:40
+    container: ghcr.io/renovatebot/renovate:41
     runs-on: ubuntu-latest
 
     steps:
